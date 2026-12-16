@@ -1,0 +1,41 @@
+name: Report a problem
+description: Something in Panora does not work as it should.
+labels: [problem]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This page is public. Please leave out licence keys, e-mail addresses and anything private, also in pictures.
+        About a payment, a refund or a key, write to support@panora.pro instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we see it too?
+      placeholder: |
+        1. Right-click the dock
+        2. ...
+    validations:
+      required: true
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often?
+      options: [Every time, Sometimes, Once]
+  - type: textarea
+    id: system
+    attributes:
+      label: Your Panora and Windows
+      description: Filled in when you come from Panora settings, General, Report a problem. Otherwise Panora's version is in Panora settings, General, and Windows' shows when you run winver.
+    validations:
+      required: true
+  - type: textarea
+    id: pictures
+    attributes:
+      label: Pictures or a short video
+      description: Drop them here.

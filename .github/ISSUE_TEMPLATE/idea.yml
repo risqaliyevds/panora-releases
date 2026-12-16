@@ -1,0 +1,23 @@
+name: Suggest an idea
+description: Something Panora could do, or do better.
+labels: [idea]
+body:
+  - type: markdown
+    attributes:
+      value: Have a look whether somebody already suggested it. A thumbs up there counts more than a second one.
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could Panora help?
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you do it today?
