@@ -9,7 +9,7 @@ signature and `update.json`, and the `index` release with `versions.json`, the l
 older versions (Panora settings › General › Version).
 
 Download the newest version from [panora.pro](https://panora.pro) or the [latest release](../../releases/latest).
-Panora runs for 7 days without a key; a licence is bought on panora.pro.
+Panora asks for a licence key when it first starts, and leaves the Windows taskbar as it is until you enter one. A licence is bought on [panora.pro](https://panora.pro).
 
 Something does not work, or could be better? [Report a problem](../../issues/new?template=problem.yml) or
 [suggest an idea](../../issues/new?template=idea.yml). About a payment, a refund or a key: support@panora.pro
